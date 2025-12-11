@@ -1,52 +1,56 @@
-Prueba Técnica Backend con Node.js, Express y MongoDB 
-Asignada por: Don Santiago
+# Prueba Técnica Backend con Node.js, Express y MongoDB  
+**Asignada por: Don Santiago**
 
-Este proyecto fue asignado para mí, Andrés Felipe Gutiérrez, con el fin de demostrar mis capacidades en el rol de Desarrollador Backend Junior.
+Este proyecto fue asignado para mí, **Andrés Felipe Gutiérrez**, con el fin de demostrar mis capacidades en el rol de **Desarrollador Backend Junior**.
 
-El objetivo es construir una API REST utilizando Node.js, Express, MongoDB y Mongoose, aplicando buenas prácticas como:
+El objetivo es construir una **API REST** utilizando **Node.js**, **Express**, **MongoDB** y **Mongoose**, aplicando buenas prácticas como:
 
-Arquitectura por capas
+- Arquitectura por capas  
+- Uso de controladores  
+- Middlewares  
+- Manejo centralizado de errores  
+- Validaciones  
 
-Uso de controladores
+---
 
-Middlewares
+## Arquitectura del Proyecto 
 
-Manejo centralizado de errores
+La estructura implementada está basada en el patrón **Modelo – Vista – Controlador (MVC)**, aunque en una API REST el equivalente es:
 
-Validaciones
+- **Models**  
+- **Controllers**  
+- **Routes**  
+- **Middlewares**  
+- **Configuraciones globales**
 
+Elegí esta arquitectura porque:
 
-La estructura que implementé está basada en el patrón Modelo – Vista – Controlador (MVC), aunque en APIs REST el equivalente sería:
+ Genera mayor orden  
+ Es escalable  
+ Facilita mantenimiento  
+ Separa responsabilidades  
+ Es estándar en la industria  
 
-Modelos (Models)
+---
 
-Controladores (Controllers)
+# Instalación y Ejecución
 
-Rutas (Routes)
+## 1️ Clonar el repositorio
 
-Middlewares
+git clone https://github.com/Guti121/prueba-backend-Conteo.git
+cd prueba-backend-Conteo
 
-Configuraciones globales
-
-Elegi esta arquitectura porque genera una percepción de mayor orden,hace el proyecto más escalable,facilita el mantenimiento,permite separar responsabilidades
-
-
-Instalación y Ejecución
-1 Clonar el repositorio
-git clone https://github.com/tu-usuario/prueba-backend.git
-cd prueba-backend
-
-2 Instalar dependencias
+2️ Instalar dependencias
 npm install
 
-3 Crear archivo .env
+3️ Crear archivo .env
 PORT=3000
 MONGO_URI=mongodb://127.0.0.1:27017/prueba_backend
 
-4 Ejecutar en modo desarrollo
+4️ Ejecutar en modo desarrollo
 npm run dev
 
-5 Ejecutar en modo producción
+5️ Ejecutar en modo producción
 npm start
 
 
@@ -71,13 +75,37 @@ Modelo de Datos: Usuario
   ]
 }
 
+Endpoints
 
-Enpoints /usuarios =>
-"/"crear y obtener usuarios
-"/:id" obtener, actualizar, delete usuario
-"/buscar/ciudad" obtener ruta
+Base URL:
 
-Recomendación de flujo:
+/usuarios
+
+Crear usuario
+
+POST /usuarios
+
+Obtener todos
+
+GET /usuarios
+
+Obtener por ID
+
+GET /usuarios/:id
+
+Actualizar usuario
+
+PUT /usuarios/:id
+
+Eliminar usuario
+
+DELETE /usuarios/:id
+
+Buscar usuarios por ciudad
+
+GET /usuarios/buscar/ciudad?ciudad=Medellin
+
+Recomendación de flujo para pruebas
 
 POST crear usuario
 
@@ -91,10 +119,11 @@ DELETE eliminar
 
 GET buscar por ciudad
 
-
-Autor
+👨‍💻 Autor
 
 Andrés Felipe Gutiérrez Roman
 Desarrollador Backend Junior
+
 GitHub: https://github.com/Guti121
-Correo: gutierrez.roman.cop@gmail.com
+
+Correo: gutierrez.roman.cop@gmail.comX
